@@ -4,7 +4,7 @@ Desenvolvedor full stack e estudante de **Análise e Desenvolvimento de Sistemas
 
 Construo aplicações completas com **.NET e Angular**, pipelines no **Databricks** e robôs em **Python** que tiram tarefas repetitivas das mãos das pessoas. Gosto de transformar processo manual em sistema, planilha bagunçada em dado confiável e dado confiável em decisão. Nos meus projetos, documento não só *o que* fiz, mas *por que* tomei cada decisão técnica.
 
-🌐 **Portfólio:** [johnatantech.github.io](https://johnatantech.github.io)  
+🌐 **Portfólio:** [johnatan-flores.github.io](https://johnatan-flores.github.io)  
 💼 **LinkedIn:** [linkedin.com/in/johnatan-flores-67595a221](https://www.linkedin.com/in/johnatan-flores-67595a221/)  
 📧 **E-mail:** [johnatan.flores@gmail.com](mailto:johnatan.flores@gmail.com)
 
@@ -14,7 +14,7 @@ Construo aplicações completas com **.NET e Angular**, pipelines no **Databrick
 
 - **Desenvolvimento full stack:** APIs em ASP.NET Core e front-ends em Angular e React/TypeScript, com testes e deploy contínuo
 - **Engenharia de dados:** pipelines no Databricks com arquitetura Medallion, qualidade de dados e detecção de anomalias
-- **Automação e RPA:** robôs em Python com Playwright e interfaces em Tkinter
+- **Automação e RPA:** robôs em Python com Playwright que retomam de onde pararam, tratam falhas e geram evidências de cada execução
 - **Análise e BI:** dashboards, KPIs e limpeza/padronização de dados
 
 ## 🧰 Tecnologias
@@ -29,6 +29,7 @@ Construo aplicações completas com **.NET e Angular**, pipelines no **Databrick
 **Automação**
 ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat&logo=playwright&logoColor=white)
 ![Tkinter](https://img.shields.io/badge/Tkinter-3776AB?style=flat&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
 
 **Desenvolvimento**
 ![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat&logo=dotnet&logoColor=white)
@@ -47,7 +48,7 @@ Construo aplicações completas com **.NET e Angular**, pipelines no **Databrick
 
 ## ⭐ Projeto em destaque
 
-### [Plataforma de Monitoramento de E-commerce](https://github.com/johnatantech/varejo-data-platform)
+### [Plataforma de Monitoramento de E-commerce](https://github.com/johnatan-flores/varejo-data-platform)
 
 Pipeline de ponta a ponta no **Databricks** sobre ~100 mil pedidos reais do marketplace Olist.
 
@@ -65,20 +66,20 @@ Pipeline de ponta a ponta no **Databricks** sobre ~100 mil pedidos reais do mark
 
 | Projeto | Descrição | Stack | Demo |
 |---|---|---|---|
-| [**Rateio**](https://github.com/johnatantech/rateio) | Divide despesas em grupo, calcula os acertos com o mínimo de transferências e gera o Pix copia e cola de cada um | .NET, Angular, SQL Server/PostgreSQL, Docker | [Abrir](https://rateioweb.vercel.app) |
-| [**Loja Virtual**](https://github.com/johnatantech/loja-virtual) | E-commerce completo: catálogo, carrinho, checkout com pagamento, painel admin, 120 testes e deploy contínuo | .NET 10, Angular 22, PostgreSQL, Docker, Playwright | [Abrir](https://loja-virtual-5nz4.onrender.com) |
-| [**Recomendador de Filmes**](https://github.com/johnatantech/recomendador-filmes) | Testa quatro jeitos de recomendar filmes com 100 mil avaliações reais e testes estatísticos; só o SVD superou de verdade os mais populares | Python, scikit-learn, SciPy, Streamlit | [Abrir](https://recomendador-filmes-jf.streamlit.app) |
-| [**Receitas por ingredientes**](https://github.com/johnatantech/receitas-app) | Informe o que tem em casa e veja receitas ranqueadas por compatibilidade, com tradução PT↔EN | .NET 10, React, TypeScript, xUnit | [Abrir](https://receitas-app-eta.vercel.app) |
-| [**Painel do Brasileirão**](https://github.com/johnatantech/dashboard-esportes) | Classificação, rodadas, artilharia e assistências com dados reais, via proxy serverless | JavaScript, Node.js, Vercel | [Abrir](https://dashboard-brasileirao-painel.vercel.app) |
-| [**WebFlow Automation**](https://github.com/johnatantech/WEBFLOW-AUTOMATION) | RPA com painel de controle: execução por etapas, cancelamento, print automático em falhas e credenciais fora do código | Python, Playwright, Tkinter | — |
-| [**DataCleaner Pro**](https://github.com/johnatantech/DataCleaner) | Valida cadastros em Excel/CSV (CPF, CNPJ alfanumérico, CEP, telefone) e separa válidos e inválidos com o motivo | Python, Pandas, Streamlit | [Abrir](https://datacleaner-johnatan.streamlit.app) |
-| [**Kaminari Sushi**](https://github.com/johnatantech/kaminari-sushi) | Site de uma página para um rodízio japonês fictício: responsivo, acessível e com deploy contínuo | HTML, CSS, Azure Static Web Apps | [Abrir](https://johnatantech.github.io/kaminari-sushi/) |
+| [**Rateio**](https://github.com/johnatan-flores/rateio) | Divide despesas em grupo, calcula os acertos com o mínimo de transferências e gera o Pix copia e cola de cada um | .NET, Angular, SQL Server/PostgreSQL, Docker | [Abrir](https://rateioweb.vercel.app) |
+| [**Robô de Onboarding**](https://github.com/johnatan-flores/robo-onboarding) | RPA que automatiza a admissão de funcionários (conta num portal sem API, contrato, agenda e e-mails), com retomada, novas tentativas, relatório e painel; 70 testes | Python, Playwright, FastAPI, SQLite | [Rodar no Codespaces](https://codespaces.new/johnatan-flores/robo-onboarding) |
+| [**Loja Virtual**](https://github.com/johnatan-flores/loja-virtual) | E-commerce completo: catálogo, carrinho, checkout com pagamento, painel admin, 120 testes e deploy contínuo | .NET 10, Angular 22, PostgreSQL, Docker, Playwright | [Abrir](https://loja-virtual-5nz4.onrender.com) |
+| [**Recomendador de Filmes**](https://github.com/johnatan-flores/recomendador-filmes) | Testa quatro jeitos de recomendar filmes com 100 mil avaliações reais e testes estatísticos; só o SVD superou de verdade os mais populares | Python, scikit-learn, SciPy, Streamlit | [Abrir](https://recomendador-filmes-jf.streamlit.app) |
+| [**Receitas por ingredientes**](https://github.com/johnatan-flores/receitas-app) | Informe o que tem em casa e veja receitas ranqueadas por compatibilidade, com tradução PT↔EN | .NET 10, React, TypeScript, xUnit | [Abrir](https://receitas-app-eta.vercel.app) |
+| [**Painel do Brasileirão**](https://github.com/johnatan-flores/dashboard-esportes) | Classificação, rodadas, artilharia e assistências com dados reais, via proxy serverless | JavaScript, Node.js, Vercel | [Abrir](https://dashboard-brasileirao-painel.vercel.app) |
+| [**WebFlow Automation**](https://github.com/johnatan-flores/WEBFLOW-AUTOMATION) | RPA com painel de controle: execução por etapas, cancelamento, print automático em falhas e credenciais fora do código | Python, Playwright, Tkinter | — |
+| [**DataCleaner Pro**](https://github.com/johnatan-flores/DataCleaner) | Valida cadastros em Excel/CSV (CPF, CNPJ alfanumérico, CEP, telefone) e separa válidos e inválidos com o motivo | Python, Pandas, Streamlit | [Abrir](https://datacleaner-johnatan.streamlit.app) |
+| [**Kaminari Sushi**](https://github.com/johnatan-flores/kaminari-sushi) | Site de uma página para um rodízio japonês fictício: responsivo, acessível e com deploy contínuo | HTML, CSS, Azure Static Web Apps | [Abrir](https://johnatan-flores.github.io/kaminari-sushi/) |
 
 ---
 
 ## 🎯 Estudando agora
 
-<!-- Ajuste conforme seu momento -->
 - Engenharia de dados em nuvem
 - Boas práticas de qualidade e observabilidade de dados
 
